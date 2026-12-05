@@ -1,0 +1,15 @@
+# Orquestracao
+apache-airflow==3.1.0
+
+# Providers do Apache Airflow
+apache-airflow-providers-postgres
+apache-airflow-providers-common-sql
+
+# Manipulacao de dados
+pandas
+
+# Geracao de arquivos Parquet
+pyarrow
+
+# Manipulacao de datas e fusos horarios
+pendulum

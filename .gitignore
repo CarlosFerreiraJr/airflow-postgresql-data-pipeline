@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Credenciais e configurações locais
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+
+# Apache Airflow
+logs/
+airflow.cfg
+airflow.db
+webserver_config.py
+
+# Dados gerados pelo pipeline
+data/
+*.parquet
+_watermark_por_estado.json
+
+# Arquivos de log
+*.log
+
+# IDEs
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
